@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "id": "6f1ab2af-14f2-41fb-bf25-9401fab62579",
+      "name": "Samarth Tyagi",
+      "email": "samarthtyagi100@gmail.com",
+      "passwordHash": "c96251d1caa72be5e19f6a7b80407eb9bc2266da3d33d2341c9aad96317073b4",
+      "createdAt": "2026-05-03T20:27:47.954Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "3ddec4afbee7f012c85c06a84518871025d2d13789d00243",
+      "userId": "6f1ab2af-14f2-41fb-bf25-9401fab62579",
+      "createdAt": "2026-05-03T20:27:47.961Z"
+    }
+  ],
+  "contacts": [],
+  "sosAlerts": [],
+  "locationShares": [],
+  "threatAnalyses": [
+    {
+      "id": "fedb0726-30ea-4fe8-8254-2990f3afcb51",
+      "userId": "6f1ab2af-14f2-41fb-bf25-9401fab62579",
+      "prompt": "4 people chasing me what to do'",
+      "threatLevel": "LOW",
+      "observations": [
+        "The situation sounds manageable but still worth monitoring.",
+        "Preventive safety steps can reduce escalation.",
+        "Keeping awareness high is still recommended."
+      ],
+      "recommendations": [
+        "Stay alert to changes around you.",
+        "Inform a trusted contact where you are.",
+        "Keep emergency tools ready.",
+        "Use safe-path guidance if you feel uncertain.",
+        "Trust your instincts if something changes."
+      ],
+      "createdAt": "2026-05-03T20:32:46.202Z"
+    },
+    {
+      "id": "273b1a98-d6f6-4c33-b2b3-6c8e57bb5c2f",
+      "userId": "6f1ab2af-14f2-41fb-bf25-9401fab62579",
+      "prompt": "Someone is following me",
+      "threatLevel": "HIGH",
+      "observations": [
+        "The description suggests immediate personal risk.",
+        "You may need to move to a secure public place right away.",
+        "Contacting trusted people or emergency services is advisable."
+      ],
+      "recommendations": [
+        "Move toward a crowded or secure location immediately.",
+        "Trigger SOS if you feel actively threatened.",
+        "Call a trusted contact and keep them on the line.",
+        "Avoid isolated streets or enclosed spaces.",
+        "Share live location until you feel safe again."
+      ],
+      "createdAt": "2026-05-03T20:33:21.330Z"
+    }
+  ],
+  "audioRecords": [],
+  "safetyPlans": [],
+  "journeys": []
+}
